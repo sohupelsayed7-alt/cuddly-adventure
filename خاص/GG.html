@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وعد وحكاية عمر ❤️</title>
+  <style>
+    body{
+      margin:0;
+      font-family: 'Tahoma', Arial, sans-serif;
+      min-height:100vh;
+      background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .card{
+      background:#fff;
+      max-width:520px;
+      width:92%;
+      padding:28px;
+      border-radius:22px;
+      box-shadow:0 20px 40px rgba(0,0,0,.15);
+      text-align:center;
+    }
+    h1{margin-top:0;color:#e63946;font-size:28px;}
+    h2{color:#1d3557;margin:10px 0 6px;font-size:20px;}
+    p{color:#333;line-height:1.8;font-size:16px;margin:8px 0;}
+    .heart{font-size:44px;margin:10px 0;animation: beat 1s infinite;}
+    @keyframes beat{0%,100%{transform:scale(1);}50%{transform:scale(1.15);} }
+    .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0;}
+    .chip{background:#fdecef;color:#e63946;padding:6px 12px;border-radius:20px;font-size:14px;}
+    .timeline{background:#f7f7f7;border-radius:16px;padding:12px;margin-top:10px;text-align:right;}
+    .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px;}
+    button{padding:12px 18px;border:none;border-radius:30px;font-size:16px;cursor:pointer;transition:.3s;}
+    .yes{background:#e63946;color:#fff;}
+    .yes:hover{background:#d62839;}
+    .no{background:#eee;}
+    .message{margin-top:16px;font-size:18px;color:#1d3557;display:none;}
+    footer{margin-top:14px;color:#777;font-size:13px;}
+  </style>
+</head>
+<body>
+  <!-- ✨ عدّل البيانات هنا بسهولة ✨ -->
+  <script>
+    const herName = 'ام عموري';
+    const birthday = '1/10/2010';
+    const favDrink = 'tewst';
+    const favFood = 'pizzaa';
+    const kidsNames = ['ailen','3moreee'];
+    const firstTalk = '31/8/2024';
+    const extraMemory = 'اول يوم اتقابلنا فيه';
+  </script>
+
+  <div class="card">
+    <h1>إلى <span id="n"></span> حبييت عمري</h1>
+    <div class="heart">❤️</div>
+
+    <p>
+      روح قلبي حببيت عمري im sory ي حببيت دادي بحبك متزعليش مني ي احلي كوتي ف الدنيا
+    </p>
+
+    <h2>حاجات بحبها فيك</h2>
+    <div class="chips">
+      <span class="chip" id="b"></span>
+      <span class="chip" id="d"></span>
+      <span class="chip" id="f"></span>
+    </div>
+
+    <h2>حكايتنا</h2>
+    <div class="timeline">
+      <p>✨ أول مرة اتكلمنا: <strong id="ft"></strong></p>
+      <p>🌸 ذكرى مميزة: <strong id="em"></strong></p>
+      <p>👶 أحلامنا الجاية: <strong id="kn"></strong></p>
+    </div>
+
+    <div class="row">
+      <button class="yes" onclick="yesClick()">سامحتك ❤️</button>
+      <button class="no" onclick="noClick()">لسه زعلانة 😔</button>
+    </div>
+
+    <div class="message" id="msg"></div>
+    <footer>متزعليش من حبيبك بقا ي ام عموري دا انتي نةر عيني ياحلي كوتييييييييي</footer>
+  </div>
+
+  <script>
+    // تعبئة البيانات
+    document.getElementById('n').textContent = herName;
+    document.getElementById('b').textContent = '🎂 عيد ميلادك: ' + birthday;
+    document.getElementById('d').textContent = '🥤 بتحبي: ' + favDrink;
+    document.getElementById('f').textContent = '🍽️ بتحبي تاكلي: ' + favFood;
+    document.getElementById('ft').textContent = firstTalk;
+    document.getElementById('em').textContent = extraMemory;
+    document.getElementById('kn').textContent = kidsNames.join('، ');
+
+    function yesClick(){
+      const msg = document.getElementById('msg');
+      msg.style.display='block';
+      msg.innerHTML = 'اجيلك اديكي حضن يبطتي ط💌❤❤❤❤';
+    }
+    function noClick(){
+      const msg = document.getElementById('msg');
+      msg.style.display='block';
+      msg.innerHTML = 'تعالي نجيب عموري لو لسه زعلانه 😂❤';
+    }
+  </script>
+</body>
+</html>
+
+</body>
+</html>
